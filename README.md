@@ -2,7 +2,7 @@
 
 ### 💻 Flutter Developer | Problem Solver | Freelancer
 
-IT student building clean, responsive, and reliable mobile applications with **Flutter & Dart**, focused on practical problem-solving and real-world software.
+IT student building clean, responsive, and reliable mobile applications with **Flutter & Dart**, focused on practical problem-solving and real-world freelance solutions.
 
 ---
 
@@ -33,24 +33,4 @@ IT student building clean, responsive, and reliable mobile applications with **F
 
 ## 🚀 Currently Learning & Building
 
-- Scalable Flutter architecture & state management (**BLoC / Clean Architecture**)
-- Offline-first data & backend integration (**SQLite / Firebase / REST APIs**)
-- Data structures & algorithmic problem solving (**LeetCode & Codewars**)
-
----
-
-## 🌟 Competitive Programming & Profiles
-
-[![Codewars](https://www.codewars.com/users/Mohammedriad12/badges/large)](https://www.codewars.com/users/Mohammedriad12)  
-[![LeetCode](https://leetcard.jacoblin.cool/Mohammedriad12?theme=dark&font=Kite%20One)](https://leetcode.com/Mohammedriad12)
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohammed-alhaj-9b3b48366)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=flat&logo=gmail)](mailto:mohamed27alhaj@gmail.com)
-
----
-
-*Thanks for visiting my profile! Open to freelance mobile projects and collaborations.*
+- Scalable Flutter architecture &
